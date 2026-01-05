@@ -1,0 +1,7 @@
+{
+  "name": "Sentinel: Privacy-First Monitor",
+  "description": "A government-authorized, privacy-preserving monitoring dashboard for reviewing non-identifying flagged events using synthetic data.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
